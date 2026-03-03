@@ -1,3 +1,4 @@
+# Note that this code uses the older version of the BGG API and will no longer run
 # Check the data pulls we want to use
 import pandas as pd
 import requests
@@ -40,7 +41,7 @@ for game in ranked_games.iterrows():
     game_id = game[1]["Game ID"]
     title = game[1]["Title"]
 
-    if os.path.exists(f"{data_folder}ratings/{game_id}_ratings.pkl") and not OVERWITE:
+    if os.path.exists(f"{data_folder}ratings/{game_id}_ratings.pkl") and (not OVERWITE):
         logger.info(f"Game {game_id} already exists, skipping")
         continue
 
@@ -106,5 +107,5 @@ for game in ranked_games.iterrows():
     user_rating_df['Game ID'] = game_id
 
     # Save the DataFrame to a CSV file
-    user_rating_df.to_pickle(f"{data_folder}ratings/{game_id}_ratings.pkl", index=False)
-    mech_cat[['Game ID', 'Type', 'Value']].to_pickle(f"{data_folder}ratings/{game_id}_mech_cat.pkl", index=False)
+    user_rating_df.to_pickle(f"{data_folder}ratings/{game_id}_ratings.pkl")
+    mech_cat[['Game ID', 'Type', 'Value']].to_pickle(f"{data_folder}ratings/{game_id}_mech_cat.pkl")
