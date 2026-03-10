@@ -1,10 +1,10 @@
 # Some of These Games are Not Like the Others
 
-Boardgamegeek is one of if not the primary board gaming website on the internet. One of it's primary features is a database of all board games. Games are classified using a varity of methods and users can rate games on a scale of 1-10. For a while I have wondered how much you can rely on those classificaitons as a reliable source of information on what a user is likely to enjoy. 
+Boardgamegeek is one of if not the primary board gaming website on the internet. One of it's primary features is a database of all board games. Games are classified using a variety of methods and users can rate games on a scale of 1-10. For a while I have wondered how much you can rely on those classifications as a reliable source of information on what a user is likely to enjoy. 
 
 ## Mechanics Vs Categories
 
-The classifications groups I'll be looking at here are the Mechanics and Categories.The distinction is a little fuzzy. However, generally speaking categories primarily consist of themes (Zombies, American Civil War, Abstract) and groupings of how the game is played (dice, cards, real time). Mechnaics on the other hand are tend to including things like phsical actions the player must do (flicking, drawing, rolling dice), the relationship between players (cooperative games, games with teams), or systems the players/characters might interact with (negotiation, movement points, trick taking). In certain places on the site mechanics are reffered to as mechanisms instead.
+The classifications groups I'll be looking at here are the Mechanics and Categories. The distinction is a little fuzzy. However, generally speaking categories primarily consist of themes (Zombies, American Civil War, Abstract) and groupings of how the game is played (dice, cards, real time). Mechanics on the other hand are tend to including things like physical actions the player must do (flicking, drawing, rolling dice), the relationship between players (cooperative games, games with teams), or systems the players/characters might interact with (negotiation, movement points, trick taking). In certain places on the site mechanics are referred to as mechanisms instead.
 
 ## Process
 In May of 2025 I downloaded all accessible reviews for the top 1000 games in addition to their categories and mechanics. Then, for each pair of games I found all reviewers who reviewed both games. Then, I found the correlation between mutual reviewers scores for each pair of games.
@@ -71,7 +71,7 @@ I was also curious about games that were inversely correlated (if you like A you
 |    4 |                  Bomb Busters |                  Cribbage |   -0.072841 |            269.0 |
 |    5 |        Kingdom Death: Monster |             World Wonders |   -0.067605 |            348.0 |
 
-This list seem reasonable to me. These are largely very different games in terms of weight, theming, and playstle. Because I limited my analysis to the top 1000 games, there aren't any games that the BGG community generally dislikes (such as Monopoly) on this list.
+This list seem reasonable to me. These are largely very different games in terms of weight, theming, and playstyle. Because I limited my analysis to the top 1000 games, there aren't any games that the BGG community generally dislikes (such as Monopoly) to build correlations with.
 
 ## Categories
 
@@ -79,7 +79,7 @@ I then tried to answer the question "which categories are the most and least pre
 
 ![Extreme Categories](./images/Extreme_Category.png)
 
-The error bars represent a 95th percenile confidence interval and the colored bars which do not cross that line are significantly more or less correlated than any two arbitrary games. While many of these results are significant zombie games seem to be particularly highly correlated with each other.
+The error bars represent a 95th percentile confidence interval and the colored bars which do not cross that line are significantly more or less correlated than any two arbitrary games. While many of these results are significant zombie games seem to be particularly highly correlated with each other.
 
 Next, I looked at if there was a relationship between the number of shared categories and the correlation between two games. Ultimately, the results are very weak (R^2^ = 0.02) and unlikely to be statistically significant.
 
@@ -97,7 +97,7 @@ I repeated a similar analysis for the mechanics. Looking first at which mechanic
 
 ![Extreme Machanics](./images/Extreme_Mechanics.png)
 
-Because there are many more mechanics, each mecanic generally has fewer games in it, leading to larger uncertainties and less statistically significant results.
+Because there are many more mechanics, each mechanic generally has fewer games in it, leading to larger uncertainties and less statistically significant results.
 
 Again, the relationship between the number of shared mechanics and the correlation in ratings is very weak (R^2^ = 0.033) and unlikely to be statistically significant.
 
@@ -109,7 +109,7 @@ Looking at the game that had the highest average correlation with other games us
 
 Magic: the Gathering has the lowest intra-mechanic correlation for eight of it's nine mechanics (Hand Management, Take That, Income, Tags, Closed Drafting, Deck Construction, Betting and Bluffing, and Interrupts). Player elimination (which is only a factor in some non-two player versions) is the only mechanic which it is not the least correlated for.
 
-Gloomhaven has the lowest intra-mechanic correlation for seven mechanics (Campaign/Battle Card Driven, Card Play Conflict Resolution, Action Retrieval, Line of Sight, Narrative Choice/Paragraph, Communication Limits, as well as Critical Hits and Failures). But in it's defence, it consists of 24 different mechanics so that is a much lower percentage of it's overall mechanics.
+Gloomhaven has the lowest intra-mechanic correlation for seven mechanics (Campaign/Battle Card Driven, Card Play Conflict Resolution, Action Retrieval, Line of Sight, Narrative Choice/Paragraph, Communication Limits, as well as Critical Hits and Failures). But in it's defense, it contains of 24 different mechanics so that is a much lower percentage of it's overall mechanics.
 
 ### Rating Distributions
 One reason these two games may show up so prominently is because they seem to have a different rating distribution. Almost every other game I could find has a relatively gaussian looking distribution. However, Magic looks like a gaussian centered at 8 except for a disproportionate number of 10's and Gloomhaven looks more like a exponential curve maxing out at 10. 
